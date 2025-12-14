@@ -1,0 +1,65 @@
+body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    font-family: 'Arial', sans-serif;
+    transition: background 0.5s ease;
+}
+
+.clock {
+    background: rgba(0, 0, 0, 0.7);
+    padding: 40px 60px;
+    border-radius: 20px;
+    box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+    backdrop-filter: blur(10px);
+    text-align: center;
+    min-width: 350px;
+}
+
+#day {
+    color: #ffffff;
+    font-size: 32px;
+    font-weight: 300;
+    margin: 0 0 10px 0;
+    letter-spacing: 2px;
+}
+
+#date {
+    color: #cccccc;
+    font-size: 18px;
+    font-weight: 300;
+    margin: 0 0 20px 0;
+    letter-spacing: 1px;
+}
+
+#time {
+    color: #00ffff;
+    font-size: 60px;
+    letter-spacing: 3px;
+    margin: 20px 0;
+    text-shadow: 0 0 20px rgba(0, 255, 255, 0.5);
+}
+
+.weather {
+    margin-top: 25px;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+#temperature {
+    color: #ffffff;
+    font-size: 28px;
+    font-weight: bold;
+    margin: 10px 0;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.3);
+}
+
+#location {
+    color: #aaaaaa;
+    font-size: 14px;
+    margin: 5px 0;
+    letter-spacing: 1px;
+}
